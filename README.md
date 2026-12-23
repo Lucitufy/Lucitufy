@@ -45,6 +45,7 @@ I'm an Informatics Multimedia Engineering student at Politeknik Negeri Samarinda
   <img src="https://img.shields.io/badge/Figma-222222?style=flat-square&logo=figma&logoColor=white" alt="Figma">
   <img src="https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white" alt="Unity">
   <img src="https://img.shields.io/badge/Studiovity-222222?style=flat-square" alt="Studiovity">
+  <img src="https://img.shields.io/badge/Blender-222222?style=flat-square&logo=blender&logoColor=white" alt="Blender">
 </p>
 
 ## 📊 GitHub Stats
