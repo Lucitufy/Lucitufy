@@ -32,15 +32,19 @@ I'm an Informatics Multimedia Engineering student at Politeknik Negeri Samarinda
   <img src="https://img.shields.io/badge/C%2B%2B-222222?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Kotlin-222222?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
 </p>
 
 ## 🎨 Creative Tools
 
 <p>
   <img src="https://img.shields.io/badge/DaVinci_Resolve-222222?style=flat-square&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve">
+  <img src="https://img.shields.io/badge/Premiere_Pro-222222?style=flat-square" alt="Premiere Pro">
+  <img src="https://img.shields.io/badge/CapCut-222222?style=flat-square" alt="CapCut">
   <img src="https://img.shields.io/badge/Photoshop-222222?style=flat-square" alt="Photoshop">
   <img src="https://img.shields.io/badge/Figma-222222?style=flat-square&logo=figma&logoColor=white" alt="Figma">
   <img src="https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/Studiovity-222222?style=flat-square" alt="Studiovity">
 </p>
 
 ## 📊 GitHub Stats
